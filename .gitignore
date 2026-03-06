@@ -1,3 +1,9 @@
+# DS os files
+DS_Store
+.DS_Store
+ds_store
+.ds_store
+
 # Logs
 logs
 *.log
